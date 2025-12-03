@@ -1,0 +1,32 @@
+{
+  "name": "dynamic-repl",
+  "version": "1.0.0",
+  "description": "dynamic repl",
+  "keywords": [
+    "repl",
+    "debug",
+    "async"
+  ],
+  "homepage": "https://github.com/yuanliwei/dynamic-repl#readme",
+  "bugs": {
+    "url": "https://github.com/yuanliwei/dynamic-repl/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/yuanliwei/dynamic-repl.git"
+  },
+  "license": "ISC",
+  "author": "yuanliwei",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1"
+  },
+  "dependencies": {
+    "acorn": "^8.15.0",
+    "escodegen": "^2.1.0"
+  }
+}
