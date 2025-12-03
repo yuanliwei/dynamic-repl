@@ -18,7 +18,7 @@
   "license": "ISC",
   "author": "yuanliwei",
   "type": "module",
-  "main": "index.js",
+  "main": "src/lib.js",
   "scripts": {
     "test": "node --test"
   },
