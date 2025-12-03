@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import { deepStrictEqual, strictEqual } from 'node:assert'
-import { addReturnToLastExpression, runInContextWithWrapper, startReplDebugServer } from './lib.js'
+import { addReturnToLastExpression, runInContextWithWrapper, startDynamicRepl } from './lib.js'
 import { createContext } from 'node:vm'
 
 test('addReturnToLastExpression', async () => {
@@ -181,9 +181,9 @@ test('runInContextWithWrapper-6294ed7b', async () => {
 })
 
 let b = 9
-test('context-repl', { skip: false }, async () => {
+test('context-repl', { skip: true }, async () => {
     // node --test-name-pattern="^context-repl$" src/lib.test.js
     let a = 90
-    let ret = await startReplDebugServer({}, p => eval(p))
+    let ret = await startDynamicRepl({}, p => eval(p))
     console.info('return', ret)
 })

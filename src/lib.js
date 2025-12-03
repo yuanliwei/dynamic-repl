@@ -26,12 +26,12 @@ export function Promise_withResolvers() {
  * dynamic-repl
  * ```js
  * // 示例：
- * await startReplDebugServer({ }, (p)=>eval(p))
+ * await startDynamicRepl({ }, (p)=>eval(p))
  * ```
  * @param {Record<string,object>} ctx 
  * @param {(p:string)=>any} [evaluator] (p)=>eval(p)
  */
-export async function startReplDebugServer(ctx, evaluator) {
+export async function startDynamicRepl(ctx, evaluator) {
     console.info(ctx)
     let signal = Promise_withResolvers()
     let result = ctx
